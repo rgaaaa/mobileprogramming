@@ -1,0 +1,42 @@
+<!--
+  ~ Copyright (C) 2026 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~      http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="800dp"
+    android:height="800dp"
+    android:viewportWidth="85.375"
+    android:viewportHeight="85.375">
+  <path
+      android:pathData="M65.692,15.15l-22.3,22.3 -1.167,-1.17 0.024,-0.023 -9.965,-9.973L-0.001,58.571l9.966,9.971 22.294,-22.3 1.171,1.17 -0.025,0.023 9.971,9.968 32.279,-32.286Z"
+      android:fillColor="#4A2E80"/>
+  <path
+      android:pathData="M85.352,5.4l0.022,29.427 -29.389,-29.387Z"
+      android:fillColor="#4A2E80"/>
+  <path
+      android:pathData="M69.225,31.55l6.43,-6.435 -9.963,-9.968 -1.533,1.533Z"
+      android:fillColor="#6A44B5"/>
+  <path
+      android:pathData="M75.663,29.222l-9.815,9.808v40.936h14.529L80.377,33.938Z"
+      android:fillColor="#4A2E80"/>
+  <path
+      android:pathData="M47.211,79.967h14.522L61.733,43.15l-14.522,14.524Z"
+      android:fillColor="#4A2E80"/>
+  <path
+      android:pathData="M32.242,50.38 L28.571,54.05v25.919L43.099,79.969L43.099,61.233l-1.782,-1.779Z"
+      android:fillColor="#4A2E80"/>
+  <path
+      android:pathData="M9.966,72.65l-0.033,-0.041v7.356h14.521L24.454,58.159l-12.433,12.43Z"
+      android:fillColor="#4A2E80"/>
+</vector>

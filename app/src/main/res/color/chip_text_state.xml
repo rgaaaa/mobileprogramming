@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Saat chip dicentang, warna teks putih -->
+    <item android:state_checked="true" android:color="#FFFFFF" />
+
+    <!-- Saat chip biasa, warna teks ungu -->
+    <item android:color="#6A5AE0" />
+</selector>

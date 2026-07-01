@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.PerformanceTrack" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/color_chip_state</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/color_chip_state</item>
+        <item name="colorSecondaryContainer">@color/color_chip_state</item>
+        <item name="colorOnSecondaryContainer">@color/white</item>
+
+        <item name="colorTertiary">@color/color_chip_state</item>
+        <item name="colorTertiaryContainer">@color/color_chip_state</item>
+    </style>
+
+    <style name="Theme.PerformanceTrack" parent="Base.Theme.PerformanceTrack" />
+</resources>

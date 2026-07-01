@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background Bar saat kosong (Abu-abu / Ungu super soft) -->
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="25dp" />
+            <solid android:color="#EAE8F5" />
+            <stroke android:width="1dp" android:color="#D6D2EE" />
+        </shape>
+    </item>
+
+    <!-- Progress Bar saat terisi (Gradasi Ungu ke Biru Cerah) -->
+    <item android:id="@android:id/progress">
+        <scale android:scaleWidth="100%">
+            <shape>
+                <corners android:radius="25dp" />
+                <gradient
+                    android:startColor="#6A5AE0"
+                    android:endColor="#3494E6"
+                    android:type="linear" />
+            </shape>
+        </scale>
+    </item>
+</layer-list>

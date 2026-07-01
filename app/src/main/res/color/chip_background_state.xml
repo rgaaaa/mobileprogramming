@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Saat chip dipilih/dicentang, warnanya jadi Ungu -->
+    <item android:state_checked="true" android:color="#6A5AE0" />
+
+    <!-- Saat chip sedang tidak dipilih, warnanya jadi Ungu Muda/Abu Lembut -->
+    <item android:color="#F0EEFA" />
+</selector>
